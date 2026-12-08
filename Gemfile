@@ -10,6 +10,9 @@ group :development, :test, :ci do
   gem 'rspec'
   gem "vcr"
   gem "webmock"
+  # activesupport 8.0 allows minitest 6, which pulls in prism; this repo tests with RSpec,
+  # so keep minitest on 5.x rather than resolving fresh, unneeded gems.
+  gem 'minitest', '~> 5.27'
 end
 
 group :test do
