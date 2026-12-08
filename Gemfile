@@ -1,7 +1,7 @@
 # A sample Gemfile
 source "https://rubygems.org"
 
-gem 'activesupport', '~> 7.2.3.1'
+gem 'activesupport', '~> 8.0.5', '>= 8.0.5.2'
 gem 'httparty'
 
 group :development, :test, :ci do
